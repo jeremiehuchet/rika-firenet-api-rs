@@ -1,4 +1,4 @@
-FROM node:22@sha256:452a97b71465cc1dfb61eddf8e5f3b6f156bab7de21f37d25d8a61eaccc24844
+FROM node:26@sha256:7cac8c49096be811e6fd4b965ace0998580f863837b09ad882cc236c461ac48a
 WORKDIR /mock
 COPY package*.json ./
 RUN npm ci --omit=dev
