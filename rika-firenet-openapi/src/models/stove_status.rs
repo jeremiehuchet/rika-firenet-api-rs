@@ -20,8 +20,8 @@ pub struct StoveStatus {
     #[serde(rename = "name")]
     pub name: String,
     /// Manufacturer
-    #[serde(rename = "oem")]
-    pub oem: String,
+    #[serde(rename = "oem", skip_serializing_if = "Option::is_none")]
+    pub oem: Option<String>,
     /// Model name
     #[serde(rename = "stoveType")]
     pub stove_type: String,
@@ -41,7 +41,6 @@ impl StoveStatus {
     pub fn new(
         stove_id: String,
         name: String,
-        oem: String,
         stove_type: String,
         last_confirmed_revision: i32,
         last_seen_minutes: i32,
@@ -52,7 +51,7 @@ impl StoveStatus {
         StoveStatus {
             stove_id,
             name,
-            oem,
+            oem: None,
             stove_type,
             last_confirmed_revision,
             last_seen_minutes,

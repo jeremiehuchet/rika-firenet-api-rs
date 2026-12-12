@@ -256,7 +256,6 @@ components:
       required:
         - stoveID
         - name
-        - oem
         - lastConfirmedRevision
         - lastSeenMinutes
         - stoveType

@@ -115,7 +115,7 @@ async fn can_get_stove_status() {
     let stove = client.status("12345".to_owned()).await.unwrap();
 
     assert_eq!(stove.stove_id, "12345");
-    assert_eq!(stove.oem, "RIKA");
+    assert_eq!(stove.oem.as_deref(), Some("RIKA"));
     assert_eq!(stove.name, "Stove 12345");
     assert_eq!(stove.sensors.input_room_temperature, "19.6");
 }

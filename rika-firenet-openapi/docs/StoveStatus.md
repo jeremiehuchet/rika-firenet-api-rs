@@ -6,7 +6,7 @@ Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **stove_id** | **String** | Stove identifier | 
 **name** | **String** | Stove name | 
-**oem** | **String** | Manufacturer | 
+**oem** | Option<**String**> | Manufacturer | [optional]
 **stove_type** | **String** | Model name | 
 **last_confirmed_revision** | **i32** |  | 
 **last_seen_minutes** | **i32** |  | 
